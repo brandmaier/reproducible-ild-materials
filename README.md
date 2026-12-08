@@ -108,6 +108,9 @@ make all DOCKER=TRUE   # render the report inside the container
 
 **Note**: On Windows, this requires to adapt a PATH variable in the Makefile manually
 
+Instead of rebuilding the image, you can download the image
+that I built and shared on Zenodo (DOI: [10.5281/zenodo.24968766](https://zenodo.org/records/24968766)).
+
 If no docker environment is available, the document can be build in the local
 R environment -- required packages need to be installed manually then:
 
